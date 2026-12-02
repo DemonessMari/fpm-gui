@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpm-gui"
+version = "0.1.0"
+description = "Plain Qt desktop frontend for Effing Package Management"
+requires-python = ">=3.10"
+dependencies = ["PySide6>=6.4"]
+license = {text = "MIT"}
+
+[project.scripts]
+fpm-gui = "fpm_gui:main"
+
+[tool.setuptools]
+py-modules = ["fpm_gui"]

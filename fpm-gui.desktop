@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=FPM GUI
+Comment=Build packages with Effing Package Management
+Exec=fpm-gui
+Icon=fpm-gui
+Terminal=false
+Categories=Development;
